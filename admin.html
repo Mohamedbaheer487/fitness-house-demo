@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio dashboard | Fitness House</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f1;--ink:#151913;--muted:#667060;--lime:#9fd93b;--lime-d:#6fa51c;--dk:#151913;--line:#e1e6da}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
+button,input,select,textarea{font:inherit;color:inherit}a{color:inherit}
+.top{position:sticky;top:0;z-index:20;background:var(--dk);color:#fff}
+.top .in{max-width:1180px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{font-family:Anton,sans-serif;font-size:22px;letter-spacing:.04em;white-space:nowrap;display:flex;align-items:center;gap:10px}.logo img{border-radius:8px}.logo small{font-family:Inter;font-size:12px;color:#a3a99c;letter-spacing:0}
+.sp{flex:1}
+.btn{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;cursor:pointer;font-weight:700;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.top .btn{background:transparent;color:#fff;border-color:#3a4135}.top .btn.dk,.btn.dk{background:var(--lime);color:#151913;border-color:var(--lime)}
+.bar{max-width:1180px;margin:0 auto;padding:14px 18px 0}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{border:0;background:none;padding:8px 16px;border-radius:10px;cursor:pointer;color:var(--muted);font-weight:700}
+.seg button.on{background:var(--dk);color:#fff}
+main{max-width:1180px;margin:0 auto;padding:16px 18px 60px}
+.tip{background:#f3fae6;border:1px solid #cfe8a6;border-radius:14px;padding:10px 14px;font-size:13px;color:#3f5a14;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+.st{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;cursor:pointer;text-align:start}
+.st span{font-size:13px;color:var(--muted)}.st b{display:block;font-size:34px;font-family:Anton,sans-serif;font-weight:400;line-height:1.1}.st.warn b{color:#c2410c}.st.ok b{color:var(--lime-d)}
+.cards{display:grid;gap:10px}
+.card{background:#fff;border:1px solid var(--line);border-inline-start:5px solid var(--c);border-radius:18px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+.who b{font-size:16px}.who div{color:var(--muted);font-size:13px}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:800;color:var(--c);background:var(--bg)}
+.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.acts button,.acts a{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 11px;cursor:pointer;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.acts .ok{background:var(--dk);border-color:var(--dk);color:#fff}.acts .go{background:var(--lime);border-color:var(--lime)}.acts .wa{color:#128c3e;border-color:#bfe5cb}.acts .ns{color:#b42318}
+@media(max-width:760px){.card{grid-template-columns:1fr}.acts{justify-content:flex-start}}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:16px;padding:30px;text-align:center;color:var(--muted)}
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(200px,1fr));gap:10px;overflow-x:auto;padding-bottom:6px}
+.col{background:#eaeee4;border-radius:16px;padding:10px;min-height:200px}.col h4{font-size:13px;margin:2px 4px 10px;display:flex;justify-content:space-between}
+.lc{background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:8px;border-inline-start:4px solid var(--c);font-size:13px}
+.lc b{font-size:14px;display:block}.lc small{color:var(--muted);display:block}.lc .acts{justify-content:flex-start;margin-top:8px}.lc .acts button,.lc .acts a{padding:5px 8px;font-size:12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.tools input{flex:1;min-width:200px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:12px;text-align:start;border-bottom:1px solid var(--line);font-size:14px;vertical-align:middle}th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;background:#fafbf8}
+.due{color:#b42318;font-weight:800}.soon{color:#c2410c;font-weight:800}.fine{color:var(--lime-d);font-weight:700}
+.tw{overflow-x:auto}
+dialog{border:0;border-radius:20px;padding:22px;width:min(520px,94vw);box-shadow:0 30px 80px rgba(0,0,0,.3)}dialog::backdrop{background:rgba(21,25,19,.5)}
+dialog h3{font-family:Anton,sans-serif;font-weight:400;font-size:28px;margin-bottom:10px}dialog form{display:grid;gap:10px}
+dialog label{display:grid;gap:4px;font-size:13px;font-weight:700}dialog input,dialog select,dialog textarea{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--dk);color:#fff;padding:10px 18px;border-radius:999px;transition:transform .25s;z-index:99}.toast.on{transform:translateX(-50%) translateY(0)}
+html[lang=ar] body,html[lang=ar] button,html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea,html[lang=ar] .st b,html[lang=ar] dialog h3{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}html[lang=ar] th{letter-spacing:0}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="logo"><img src="media/logo.jpg" alt="" width="34" height="34">FITNESS HOUSE<small data-t="sub">Studio dashboard</small></div><span class="sp"></span>
+  <button class="btn dk" id="addB" data-t="add">+ New member</button><button class="btn" id="addT" data-t="addt">+ New trial</button><a class="btn" id="lang" href="admin-ar.html">العربية</a><a class="btn" id="site" href="index.html" data-t="site">Website</a>
+</div></header>
+<div class="bar"><div class="seg" id="vSeg"><button data-v="today" class="on" data-t="v1">Today</button><button data-v="leads" data-t="v2">Trial leads</button><button data-v="members" data-t="v3">Members & renewals</button></div></div>
+<main>
+  <div class="tip" data-t="tip">Demo with sample members and trials. Free-trial bookings from the website land here instantly. Move each lead forward with one tap, check members in, and send renewal reminders on WhatsApp. In the real version this is protected by a login and stored in a secure online database.</div>
+  <div class="stats" id="stats"></div>
+  <div id="view"></div>
+</main>
+<dialog id="dlg"><h3 id="dT"></h3><form id="af" method="dialog">
+  <div class="two"><label><span data-t="fn">Name</span><input name="name" required></label><label><span data-t="fp">Phone</span><input name="phone" required dir="ltr"></label></div>
+  <label><span data-t="fpg">Program</span><select name="program" id="fPg"></select></label>
+  <div class="two" id="memF"><label><span data-t="fpl">Plan</span><select name="plan" id="fPl"></select></label><label><span data-t="fs">Start date</span><input type="date" name="start"></label></div>
+  <div class="two" id="trF"><label><span data-t="fd">Trial day</span><input type="date" name="date"></label><label><span data-t="ft">Time</span><select name="time" id="fTm"></select></label></div>
+  <label><span data-t="fg">Goal / notes</span><textarea name="goal" rows="2"></textarea></label>
+  <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" value="cancel" formnovalidate data-t="cancel">Cancel</button><button class="btn dk" value="save" data-t="save">Save</button></div>
+</form></dialog>
+<div class="toast" id="toastEl"></div>
+<script src="data.js"></script>
+<script>
+const AR=FH.AR,X=(e,a)=>AR?a:e;
+const T={sub:'لوحة تحكم الاستوديو',add:'+ عضو جديد',addt:'+ تجربة جديدة',site:'الموقع',v1:'اليوم',v2:'عملاء التجربة',v3:'الأعضاء والتجديد',
+tip:'نسخة تجريبية بأعضاء وتجارب افتراضية. حجوزات التجربة المجانية من الموقع تظهر هنا فورًا. حرّك كل عميل للمرحلة التالية بضغطة، وسجّل حضور الأعضاء، وأرسل تذكير التجديد على واتساب. في النسخة الحقيقية تكون محمية بكلمة مرور ومحفوظة في قاعدة بيانات آمنة على الإنترنت.',
+fn:'الاسم',fp:'الهاتف',fpg:'البرنامج',fpl:'الباقة',fs:'تاريخ البداية',fd:'يوم التجربة',ft:'الوقت',fg:'الهدف / ملاحظات',cancel:'إلغاء',save:'حفظ'};
+if(AR){document.querySelectorAll('[data-t]').forEach(e=>{if(T[e.dataset.t])e.innerHTML=T[e.dataset.t]});document.title='لوحة تحكم الاستوديو | Fitness House';lang.textContent='English';lang.href='admin.html';site.href='ar.html'}
+let view='today',q='',mode='member';
+const V=document.getElementById('view');
+function toast(t){toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>toastEl.classList.remove('on'),1800)}
+const first=n=>n.split(' ')[0];
+const wa=(p,t)=>`https://wa.me/${FH.waNum(p)}?text=${encodeURIComponent(t)}`;
+const waTrial=a=>wa(a.phone,X(`Hi ${first(a.name)}, this is Fitness House. Your free ${FH.pg(a.program).en} trial is on ${FH.niceDay(a.date)} at ${FH.t12(a.time)}. Wear comfy clothes and bring water. See you!`,`أهلًا ${first(a.name)}، معك Fitness House. تجربتك المجانية (${FH.pg(a.program).ar}) يوم ${FH.niceDay(a.date)} الساعة ${FH.t12(a.time)}. البس لبس مريح وهات مياه. في انتظارك!`));
+const waRenew=m=>wa(m.phone,X(`Hi ${first(m.name)}, this is Fitness House. Your ${FH.pl(m.plan).en} plan ends on ${FH.niceDay(m.end)}. Reply to renew and keep your progress going!`,`أهلًا ${first(m.name)}، معك Fitness House. باقتك (${FH.pl(m.plan).ar}) تنتهي يوم ${FH.niceDay(m.end)}. رد علينا للتجديد وكمّل تقدمك!`));
+const waMiss=m=>wa(m.phone,X(`Hi ${first(m.name)}, we miss you at Fitness House! Want us to save you a spot this week?`,`أهلًا ${first(m.name)}، وحشتنا في Fitness House! تحب نحجز لك مكان الأسبوع ده؟`));
+function endTxt(m){const n=FH.daysTo(m.end);return n<0?`<span class="due">${X('Expired','انتهت')} ${FH.niceDay(m.end)}</span>`:n<=7?`<span class="soon">${X('Ends','تنتهي')} ${FH.niceDay(m.end)}</span>`:`<span class="fine">${X('Active until','سارية حتى')} ${FH.niceDay(m.end)}</span>`}
+function setStage(id,s){const A=FH.trials(),a=A.find(x=>x.id==id);a.stage=s;FH.saveTrials(A);
+ if(s==='Joined'&&!FH.members().some(m=>FH.waNum(m.phone)===FH.waNum(a.phone))){const M=FH.members(),start=FH.day(0);M.push({id:Date.now(),name:a.name,phone:a.phone,program:a.program,plan:'m1',start,end:FH.addDays(start,30),sessionsLeft:null,visits:0,lastVisit:'',notes:a.goal||''});FH.saveMembers(M);toast(X('Added to members','تمت الإضافة للأعضاء'))}else toast(X('Saved: ','تم الحفظ: ')+FH.L(FH.STAGES[s]))
+ render()}
+const NEXT={New:['Booked',X('Trial booked','تم الحجز')],Booked:['Came',X('Came','حضر')],Came:['Joined',X('Joined','اشترك')]};
+function trialActs(a){const n=NEXT[a.stage];return `${n?`<button class="${a.stage==='Came'?'go':'ok'}" data-id="${a.id}" data-s="${n[0]}">${n[1]}</button>`:''}${['New','Booked','Came'].includes(a.stage)?`<button class="ns" data-id="${a.id}" data-s="Lost">${X('Not now','ليس الآن')}</button>`:`<button data-id="${a.id}" data-s="Booked">${X('Undo','تراجع')}</button>`}<a class="wa" target="_blank" rel="noopener" href="${waTrial(a)}">WhatsApp</a><a href="tel:${FH.esc(a.phone)}">${X('Call','اتصال')}</a>`}
+function checkIn(id){const M=FH.members(),m=M.find(x=>x.id==id);if(m.lastVisit===FH.day(0)){toast(X('Already checked in today','تم تسجيل الحضور اليوم بالفعل'));return}
+ m.visits++;m.lastVisit=FH.day(0);if(m.sessionsLeft!=null)m.sessionsLeft=Math.max(0,m.sessionsLeft-1);FH.saveMembers(M);toast(X(`${first(m.name)} checked in`,`تم تسجيل حضور ${first(m.name)}`));render()}
+function renew(id){const M=FH.members(),m=M.find(x=>x.id==id),p=FH.pl(m.plan);const s=FH.daysTo(m.end)<0?FH.day(0):m.end;m.start=s;m.end=FH.addDays(s,p.days);if(p.sessions)m.sessionsLeft=(m.sessionsLeft||0)+p.sessions;FH.saveMembers(M);toast(X('Renewed until ','تم التجديد حتى ')+FH.niceDay(m.end));render()}
+function render(){
+ vSeg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));
+ const A=FH.trials(),M=FH.members(),td=FH.day(0);
+ const tT=A.filter(a=>a.date===td&&a.stage!=='Lost'),due=M.filter(m=>FH.daysTo(m.end)<=7),open=A.filter(a=>['New','Booked','Came'].includes(a.stage)),act=M.filter(m=>FH.daysTo(m.end)>=0);
+ stats.innerHTML=[[X('Trials today','تجارب اليوم'),tT.length,'today'],[X('Open trial leads','عملاء تجربة مفتوحون'),open.length,'leads','warn'],[X('Active members','أعضاء نشطون'),act.length,'members','ok'],[X('Renewals due (7 days)','تجديدات مستحقة (7 أيام)'),due.length,'members','warn']].map(s=>`<button class="st ${s[3]||''}" data-go="${s[2]}"><span>${s[0]}</span><b>${s[1]}</b></button>`).join('');
+ if(view==='today'){
+  const L=tT.sort((a,b)=>a.time.localeCompare(b.time));
+  const here=M.filter(m=>m.lastVisit===td);
+  V.innerHTML=`<h3 style="margin:4px 0 10px">${X('Free trials today','التجارب المجانية اليوم')}</h3>`+(L.length?`<div class="cards">${L.map(a=>`<div class="card" style="--c:${FH.STAGES[a.stage].c}"><div class="who"><b>${FH.t12(a.time)} · ${FH.esc(a.name)}</b> <span class="pill">${FH.L(FH.STAGES[a.stage])}</span><div>${FH.L(FH.pg(a.program))} · <span dir="ltr">${FH.esc(a.phone)}</span>${a.goal?' · '+FH.esc(a.goal):''}${a.src==='Website'?` · <b style="color:var(--lime-d)">${X('Website','الموقع')}</b>`:''}</div></div><div class="acts">${trialActs(a)}</div></div>`).join('')}</div>`:`<div class="empty">${X('No trials today.','لا توجد تجارب اليوم.')}</div>`)
+  +`<h3 style="margin:22px 0 10px">${X('Checked in today','الحضور اليوم')} (${here.length})</h3>`+(here.length?`<div class="cards">${here.map(m=>`<div class="card" style="--c:var(--lime)"><div class="who"><b>${FH.esc(m.name)}</b><div>${FH.L(FH.pg(m.program))} · ${m.visits} ${X('visits','زيارة')}</div></div></div>`).join('')}</div>`:`<div class="empty">${X('Use “Check in” in Members when someone arrives.','استخدم زر "تسجيل حضور" في الأعضاء عند وصول أي عضو.')}</div>`);
+ } else if(view==='leads'){
+  V.innerHTML=`<div class="tools"><button class="btn" id="csv">${X('Export leads (CSV)','تصدير العملاء (CSV)')}</button></div><div class="pipe">${Object.keys(FH.STAGES).map(s=>{const L=A.filter(a=>a.stage===s).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));return `<div class="col"><h4><span>${FH.L(FH.STAGES[s])}</span><span>${L.length}</span></h4>${L.map(a=>`<div class="lc" style="--c:${FH.STAGES[s].c}"><b>${FH.esc(a.name)}</b><small>${FH.L(FH.pg(a.program))}</small><small>${FH.niceDay(a.date)} · ${FH.t12(a.time)} · ${FH.esc(a.src)}</small>${a.goal?`<small>${FH.esc(a.goal)}</small>`:''}<div class="acts">${trialActs(a)}</div></div>`).join('')}</div>`}).join('')}</div>`;
+ } else {
+  const L=M.filter(m=>!q||(m.name+' '+m.phone).toLowerCase().includes(q)).sort((a,b)=>a.end.localeCompare(b.end));
+  V.innerHTML=`<div class="tools"><input id="qq" placeholder="${X('Search name or phone','ابحث بالاسم أو الهاتف')}" value="${FH.esc(q)}"><button class="btn" id="csvm">${X('Export members (CSV)','تصدير الأعضاء (CSV)')}</button></div><div class="tw"><table><thead><tr><th>${X('Member','العضو')}</th><th>${X('Plan','الباقة')}</th><th>${X('Membership','الاشتراك')}</th><th>${X('Visits','الزيارات')}</th><th></th></tr></thead><tbody>${L.map(m=>{const n=FH.daysTo(m.end),gone=m.lastVisit&&FH.daysTo(m.lastVisit)<-6;return `<tr><td><b>${FH.esc(m.name)}</b><br><small style="color:var(--muted)">${FH.L(FH.pg(m.program))} · <span dir="ltr">${FH.esc(m.phone)}</span></small></td><td>${FH.L(FH.pl(m.plan))}${m.sessionsLeft!=null?`<br><small style="color:var(--muted)">${m.sessionsLeft} ${X('sessions left','جلسة متبقية')}</small>`:''}</td><td>${endTxt(m)}</td><td>${m.visits}${m.lastVisit?`<br><small style="color:var(--muted)">${X('last','آخر')} ${FH.niceDay(m.lastVisit)}</small>`:''}</td><td><div class="acts"><button class="ok" data-ci="${m.id}">${X('Check in','تسجيل حضور')}</button>${n<=7?`<a class="wa" target="_blank" rel="noopener" href="${waRenew(m)}">${X('Renewal reminder','تذكير بالتجديد')}</a><button class="go" data-rn="${m.id}">${X('Renew','تجديد')}</button>`:gone?`<a class="wa" target="_blank" rel="noopener" href="${waMiss(m)}">${X('We miss you','وحشتنا')}</a>`:''}</div></td></tr>`}).join('')}</tbody></table></div>`;
+  const qq=document.getElementById('qq');qq.oninput=()=>{q=qq.value.toLowerCase();const pos=qq.selectionStart;render();const n=document.getElementById('qq');n.focus();n.setSelectionRange(pos,pos)};
+ }
+}
+function csv(rows,name){const l=document.createElement('a');l.href=URL.createObjectURL(new Blob(['﻿'+rows.map(r=>r.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\n')],{type:'text/csv'}));l.download=name;l.click()}
+document.addEventListener('click',e=>{const t=e.target;
+ if(t.dataset.s&&t.dataset.id)setStage(t.dataset.id,t.dataset.s);
+ if(t.dataset.ci)checkIn(t.dataset.ci);if(t.dataset.rn)renew(t.dataset.rn);
+ if(t.dataset.v){view=t.dataset.v;render()}
+ if(t.closest('[data-go]')){view=t.closest('[data-go]').dataset.go;render()}
+ if(t.id==='csv')csv([['Name','Phone','Program','Trial date','Time','Stage','Source','Goal'],...FH.trials().map(a=>[a.name,a.phone,FH.pg(a.program).en,a.date,a.time,a.stage,a.src,a.goal])],'fitness-house-trials.csv');
+ if(t.id==='csvm')csv([['Name','Phone','Program','Plan','Start','End','Visits','Last visit'],...FH.members().map(m=>[m.name,m.phone,FH.pg(m.program).en,FH.pl(m.plan).en,m.start,m.end,m.visits,m.lastVisit])],'fitness-house-members.csv');
+});
+fPg.innerHTML=FH.PROGRAMS.map(p=>`<option value="${p.id}">${FH.L(p)}</option>`).join('');
+fPl.innerHTML=FH.PLANS.map(p=>`<option value="${p.id}">${FH.L(p)}</option>`).join('');
+fTm.innerHTML=FH.SLOTS.map(t=>`<option value="${t}">${FH.t12(t)}</option>`).join('');
+function openD(m){mode=m;af.reset();memF.style.display=m==='member'?'':'none';trF.style.display=m==='trial'?'':'none';af.start.value=FH.day(0);af.date.value=FH.day(1);dT.textContent=m==='member'?X('New member','عضو جديد'):X('New trial','تجربة جديدة');dlg.showModal()}
+addB.onclick=()=>openD('member');addT.onclick=()=>openD('trial');
+af.addEventListener('submit',e=>{if(!e.submitter||e.submitter.value!=='save')return;const f=new FormData(af);
+ if(mode==='member'){const p=FH.pl(f.get('plan')),M=FH.members();M.push({id:Date.now(),name:f.get('name').trim(),phone:f.get('phone').trim(),program:f.get('program'),plan:p.id,start:f.get('start'),end:FH.addDays(f.get('start'),p.days),sessionsLeft:p.sessions||null,visits:0,lastVisit:'',notes:f.get('goal').trim()});FH.saveMembers(M);view='members'}
+ else{FH.addTrial({name:f.get('name').trim(),phone:f.get('phone').trim(),program:f.get('program'),date:f.get('date'),time:f.get('time'),goal:f.get('goal').trim(),src:'Phone',stage:'Booked'});view='leads'}
+ render();toast(X('Saved','تم الحفظ'))});
+addEventListener("storage",render);
+render();
+</script>
+</body>
+</html>

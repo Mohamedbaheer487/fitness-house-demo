@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness House | Functional Training Studio, Fifth Settlement</title>
+<meta name="description" content="Fitness House, Fifth Settlement: functional training groups, private training, rehabilitation, kickboxing and kids boxing. Book a free trial.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f0c;--card:#161915;--ink:#f3f5ef;--muted:#a3a99c;--lime:#9fd93b;--lime-d:#7fb723;--line:#262b23}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:.95;text-transform:uppercase;letter-spacing:.01em}
+h1{font-size:clamp(56px,9vw,128px)}h2{font-size:clamp(40px,5.6vw,76px)}h3{font-size:26px}
+.lime{color:var(--lime)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.kick:before{content:"";width:22px;height:2px;background:var(--lime)}
+.sub{color:var(--muted);max-width:560px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font:800 15px Inter,sans-serif;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.bp{background:var(--lime);color:#0d0f0c}.bp:hover{background:#b4ec50}.bo{border:1.5px solid #3a4135;color:var(--ink)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s}.nav.s{background:rgba(13,15,12,.9);backdrop-filter:blur(12px)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;height:76px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Anton,sans-serif;font-size:22px;letter-spacing:.04em;white-space:nowrap}.logo img{border-radius:12px}
+.links{display:flex;gap:26px;font-weight:600;font-size:14px;color:var(--muted)}.links a:hover{color:var(--ink)}
+.nr{display:flex;align-items:center;gap:14px;font-weight:700;font-size:14px}
+@media(max-width:880px){.links{display:none}}@media(max-width:480px){.nr .btn{display:none}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 70px;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,15,12,.7) 0%,rgba(13,15,12,.62) 45%,rgba(13,15,12,.97) 100%)}
+.hero p.sub{margin:20px 0 30px;color:#d6dbcf}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}.trust b{font-family:Anton,sans-serif;font-size:40px;display:block;line-height:1;color:var(--lime)}.trust span{font-size:13px;color:#c7ccc0}
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;background:var(--lime);color:#0d0f0c}
+.mq div{display:inline-block;animation:mq 26s linear infinite;font-family:Anton,sans-serif;font-size:26px;text-transform:uppercase;letter-spacing:.03em}
+.mq span{margin:0 22px}@keyframes mq{to{transform:translateX(-50%)}}
+html[dir=rtl] .mq div{animation-name:mqr}@keyframes mqr{to{transform:translateX(50%)}}
+section{padding:100px 0}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}@media(max-width:900px){.pg{grid-template-columns:1fr 1fr}}@media(max-width:560px){.pg{grid-template-columns:1fr}}
+.pc{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;cursor:pointer;border:1px solid var(--line);background:var(--card)}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.68;transition:transform .6s,opacity .3s}
+.pc:hover img{transform:scale(1.06);opacity:.7}
+.pc:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(13,15,12,.95));z-index:1}
+.pc>*:not(img){position:relative;z-index:2}.pc p{color:#c7ccc0;font-size:15px}.pc span{margin-top:10px;font-weight:800;color:var(--lime);font-size:14px}
+.pc.t{background:var(--lime);color:#0d0f0c;border:0}.pc.t:before{display:none}.pc.t p{color:#24301a}.pc.t span{color:#0d0f0c}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}@media(max-width:760px){.reels{grid-template-columns:1fr 1fr}.reels .rl:nth-child(3){display:none}}
+.rl{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/16;background:#000;cursor:pointer}
+.rl video{width:100%;height:100%;object-fit:cover}
+.rl small{position:absolute;bottom:12px;inset-inline-start:12px;background:rgba(0,0,0,.6);padding:6px 12px;border-radius:999px;font-weight:700;font-size:12px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}@media(max-width:900px){.why{grid-template-columns:1fr}}
+.why .ph{border-radius:30px;overflow:hidden;height:520px}.why .ph img{width:100%;height:100%;object-fit:cover}
+.wl{display:grid;gap:12px;margin-top:26px}.wl div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.wl b{display:block}.wl small{color:var(--muted);font-size:14px}.wl i{font-style:normal;flex:none;width:40px;height:40px;border-radius:12px;background:rgba(159,217,59,.12);display:grid;place-items:center;color:var(--lime);font-weight:800}
+.book{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:44px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+@media(max-width:900px){.book{grid-template-columns:1fr;padding:22px}}
+.fm{background:#0f110e;border:1px solid var(--line);border-radius:24px;padding:22px}
+.step{margin-bottom:18px}.step>b{display:block;font-size:13px;font-weight:800;margin-bottom:8px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid #30362b;background:transparent;border-radius:999px;padding:8px 15px;font:700 14px Inter,sans-serif;cursor:pointer;color:var(--ink)}
+.chips button.on{background:var(--lime);border-color:var(--lime);color:#0d0f0c}
+.chips button:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.days button{display:flex;flex-direction:column;align-items:center;line-height:1.2;border-radius:16px}.days small{font-size:11px;opacity:.8}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.two{grid-template-columns:1fr}}
+input,textarea{font:500 15px Inter,sans-serif;padding:12px 14px;border:1.5px solid #30362b;border-radius:14px;background:#161915;width:100%;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--lime)}
+.sum{background:#1b2016;border-radius:14px;padding:12px 14px;font-size:14px;color:#cfe8a6;margin:4px 0 12px;font-weight:600}
+.msg{display:none;margin-top:12px;padding:14px 16px;border-radius:14px;font-size:15px}
+.msg.ok{display:block;background:#1b2a12;border:1px solid #4d7a1f;color:#d9f5ad}.msg.err{display:block;background:#2e1512;border:1px solid #7a2a1f;color:#ffc9bf}
+.visit{display:grid;grid-template-columns:1fr 1.3fr;gap:18px;margin-top:34px}@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.vbox{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:10px;align-content:start}.vbox p{color:var(--muted)}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:320px}.map iframe{width:100%;height:100%;min-height:320px;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+footer{border-top:1px solid var(--line);color:var(--muted);padding:40px 0;font-size:14px}footer .demo{margin-top:10px;font-size:12px;color:#6f7568}footer a{text-decoration:underline}
+.waf{position:fixed;bottom:20px;inset-inline-end:20px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.intro{animation:up 1s cubic-bezier(.2,.7,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(30px)}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.mq div{animation:none}}
+html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .btn,html[lang=ar] button,html[lang=ar] input,html[lang=ar] textarea,html[lang=ar] .mq div{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .mq div{font-weight:700;line-height:1.2}html[lang=ar] h1{font-size:clamp(44px,7vw,92px)}html[lang=ar] h2{font-size:clamp(32px,4.6vw,58px)}
+html[lang=ar] .kick,html[lang=ar] .step>b{letter-spacing:0}
+</style>
+</head>
+<body>
+<header class="nav" id="nav"><div class="wrap in">
+  <a class="logo" href="#"><img src="media/logo.jpg" alt="Fitness House logo" width="42" height="42"><span>FITNESS HOUSE</span></a>
+  <nav class="links"><a href="#programs" data-t="n1">Programs</a><a href="#reels" data-t="n2">Inside the studio</a><a href="#why" data-t="n3">Why us</a><a href="#book" data-t="n4">Free trial</a></nav>
+  <div class="nr"><a id="lang" href="ar.html">العربية</a><a class="btn bp" href="#book" style="min-height:44px" data-t="nb">Book a free trial</a></div>
+</div></header>
+
+<section class="hero">
+  <video autoplay muted loop playsinline poster="media/studio.jpg" src="media/group.mp4"></video>
+  <div class="wrap intro">
+    <span class="kick" data-t="h0">Functional training studio · Fifth Settlement</span>
+    <h1 style="margin-top:16px" data-t="h1">Fitness is life.<br><span class="lime">Fitness is happiness.</span></h1>
+    <p class="sub" data-t="h2">Small-group functional training, private coaching, rehabilitation and kickboxing, with coaches who build a plan around your body and your goal.</p>
+    <div class="cta"><a class="btn bp" href="#book" data-t="h3">Book a free trial</a><a class="btn bo" href="tel:+201010632331" data-t="h4">Call 010 1063 2331</a></div>
+    <div class="trust"><div><b>4.9</b><span data-t="t1">Google rating</span></div><div><b>12K</b><span data-t="t2">Facebook followers</span></div><div><b data-t="t3b">8 AM</b><span data-t="t3">first class</span></div></div>
+  </div>
+</section>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="programs">
+  <div class="wrap">
+    <div class="rv"><span class="kick" data-t="p0">Programs</span><h2 style="margin-top:14px" data-t="p1">Train with a<br><span class="lime">different concept.</span></h2></div>
+    <div class="pg" id="pg"></div>
+  </div>
+</section>
+
+<section id="reels" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="kick" data-t="r0">Inside the studio</span><h2 style="margin-top:14px" data-t="r1">Real sessions.<br><span class="lime">Real people.</span></h2><p class="sub" style="margin-top:14px" data-t="r2">Straight from the Fitness House Instagram. Tap a video for sound.</p></div>
+    <div class="reels rv">
+      <div class="rl"><video muted loop playsinline preload="metadata" poster="media/coach.jpg" src="media/training.mp4"></video><small data-t="rv1">Coaching</small></div>
+      <div class="rl"><video muted loop playsinline preload="metadata" poster="media/mat.jpg" src="media/group.mp4"></video><small data-t="rv2">Functional training</small></div>
+      <div class="rl"><video muted loop playsinline preload="metadata" poster="media/race.jpg" src="media/race.mp4"></video><small data-t="rv3">Alpha Race 2026</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="padding-top:0">
+  <div class="wrap why">
+    <div class="ph rv"><img src="media/sled.jpg" alt="Sled push training at a fitness race" loading="lazy"></div>
+    <div class="rv">
+      <span class="kick" data-t="w0">Why Fitness House</span>
+      <h2 style="margin-top:14px" data-t="w1">Coaches who<br><span class="lime">actually coach.</span></h2>
+      <p class="sub" style="margin-top:14px" data-t="w2">What members mention most in their Google reviews:</p>
+      <div class="wl">
+        <div><i>01</i><div><b data-t="w3">Professional, supportive coaches</b><small data-t="w3s">"Professional coach" and "supportive coach" are the top review topics, including Coach Asmaa.</small></div></div>
+        <div><i>02</i><div><b data-t="w4">A plan made for you</b><small data-t="w4s">Personalized plans and private training, not a random workout.</small></div></div>
+        <div><i>03</i><div><b data-t="w5">Safe with injuries</b><small data-t="w5s">Rehabilitation and injury guidance so you train without fear.</small></div></div>
+        <div><i>04</i><div><b data-t="w6">You leave in a better mood</b><small data-t="w6s">Members say the energy lifts their mood every session.</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book rv">
+      <div>
+        <span class="kick" data-t="b0">Free trial</span>
+        <h2 style="margin-top:14px" data-t="b1">Your first<br><span class="lime">session is on us.</span></h2>
+        <p class="sub" style="margin-top:14px" data-t="b2">Pick a program, day and time. A coach will message you on WhatsApp to confirm and ask about your goal. Full sessions are hidden so groups stay small.</p>
+      </div>
+      <form class="fm" id="bf" novalidate>
+        <div class="step"><b data-t="q1">Program</b><div class="chips" id="cPg"></div></div>
+        <div class="step"><b data-t="q2">Day</b><div class="chips days" id="cDay"></div></div>
+        <div class="step"><b data-t="q3">Time</b><div class="chips" id="cTime"></div></div>
+        <div class="step"><b data-t="q4">Your details</b><div class="two"><input id="nm" autocomplete="name" data-ph="q4a" placeholder="Your name"><input id="ph" type="tel" dir="ltr" autocomplete="tel" data-ph="q4b" placeholder="Phone (01xxxxxxxxx)"></div><input id="gl" style="margin-top:10px" data-ph="q4c" placeholder="Your goal or any injury (optional)"></div>
+        <div class="sum" id="sum"></div>
+        <button class="btn bp" type="submit" style="width:100%" data-t="go">Book my free trial</button>
+        <div class="msg" id="msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="kick" data-t="v0">Visit us</span><h2 style="margin-top:14px" data-t="v1">Fifth <span class="lime">Settlement.</span></h2></div>
+    <div class="visit rv">
+      <div class="vbox">
+        <b style="font-size:18px">Fitness House</b>
+        <p data-t="v2">19 Akhnaton School St., opposite Saudi Market, Fifth Settlement, New Cairo</p>
+        <p data-t="v3">Morning and evening sessions, from 8 AM</p>
+        <p><a href="tel:+201010632331" dir="ltr" style="font-weight:800;color:var(--ink)">010 1063 2331</a></p>
+        <a class="btn bp" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fitness+House+19+Akhnaton+New+Cairo" data-t="v4">Get directions</a>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=Fitness+House,+19+Akhnaton,+New+Cairo&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><b style="color:var(--ink)">Fitness House</b> · <a href="https://www.instagram.com/fitness_house_studio/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/Fitness.House.Studio/" target="_blank" rel="noopener">Facebook</a><p class="demo" data-t="fd">Demo prepared by Nova Digital Foundry. Logo, videos and photos are from Fitness House's public Instagram and Facebook.</p></div></footer>
+<a class="waf" id="waF" target="_blank" rel="noopener" href="#" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+<script src="data.js"></script>
+<script>
+const AR=FH.AR,X=(e,a)=>AR?a:e;
+const T={n1:'البرامج',n2:'داخل الاستوديو',n3:'لماذا نحن',n4:'تجربة مجانية',nb:'احجز تجربة مجانية',
+h0:'استوديو تدريب وظيفي · التجمع الخامس',h1:'اللياقة حياة.<br><span class="lime">اللياقة سعادة.</span>',h2:'تدريب وظيفي في مجموعات صغيرة، وتدريب خاص، وإعادة تأهيل، وكيك بوكسينج، مع مدربين يصممون خطة تناسب جسمك وهدفك.',h3:'احجز تجربة مجانية',h4:'اتصل 010 1063 2331',
+t1:'تقييم جوجل',t2:'متابع على فيسبوك',t3b:'8 ص',t3:'أول حصة',
+p0:'البرامج',p1:'تدرّب<br><span class="lime">بمفهوم مختلف.</span>',
+r0:'داخل الاستوديو',r1:'حصص حقيقية.<br><span class="lime">ناس حقيقيون.</span>',r2:'من حساب Fitness House على إنستجرام مباشرة. اضغط على الفيديو لتشغيل الصوت.',rv1:'التدريب',rv2:'التدريب الوظيفي',rv3:'سباق Alpha 2026',
+w0:'لماذا Fitness House',w1:'مدربون<br><span class="lime">يدرّبون فعلًا.</span>',w2:'أكثر ما يذكره الأعضاء في تقييماتهم على جوجل:',
+w3:'مدربون محترفون وداعمون',w3s:'"مدرب محترف" و"مدرب داعم" أكثر المواضيع تكرارًا في التقييمات، ومنها الكابتن أسماء.',w4:'خطة مصممة لك',w4s:'خطط شخصية وتدريب خاص، وليس تمرينًا عشوائيًا.',w5:'أمان مع الإصابات',w5s:'إعادة تأهيل وإرشاد للإصابات لتتدرب بلا خوف.',w6:'تخرج بمزاج أفضل',w6s:'يقول الأعضاء إن الطاقة ترفع مزاجهم في كل حصة.',
+b0:'تجربة مجانية',b1:'حصتك الأولى<br><span class="lime">علينا.</span>',b2:'اختر البرنامج واليوم والوقت. سيتواصل معك مدرب على واتساب للتأكيد والسؤال عن هدفك. الحصص الممتلئة لا تظهر لتبقى المجموعات صغيرة.',
+q1:'البرنامج',q2:'اليوم',q3:'الوقت',q4:'بياناتك',go:'احجز تجربتي المجانية',
+v0:'موقعنا',v1:'التجمع <span class="lime">الخامس.</span>',v2:'19 شارع مدرسة إخناتون، أمام سعودي ماركت، التجمع الخامس، القاهرة الجديدة',v3:'حصص صباحية ومسائية، من 8 صباحًا',v4:'الاتجاهات',
+fd:'نسخة تجريبية من إعداد Nova Digital Foundry. الشعار والفيديوهات والصور من حسابات Fitness House العامة على إنستجرام وفيسبوك.'};
+const PH={q4a:'اسمك',q4b:'رقم الهاتف (01xxxxxxxxx)',q4c:'هدفك أو أي إصابة (اختياري)'};
+if(AR){document.querySelectorAll('[data-t]').forEach(e=>{if(T[e.dataset.t])e.innerHTML=T[e.dataset.t]});document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=PH[e.dataset.ph]);document.title='Fitness House | استوديو تدريب وظيفي، التجمع الخامس';lang.textContent='English';lang.href='index.html'}
+const mqW=X(['Functional training','Private training','Rehabilitation','Kickboxing','Kids boxing','Fitness camp'],['تدريب وظيفي','تدريب خاص','إعادة تأهيل','كيك بوكسينج','بوكسينج أطفال','معسكر لياقة']);
+mq.innerHTML=(mqW.map(w=>`<span>${w}</span><span>●</span>`).join('')).repeat(4);
+const PD=[['functional','mat.jpg','Small groups, big energy. Strength, cardio and mobility in one session, HYROX-style.','مجموعات صغيرة وطاقة كبيرة. قوة وكارديو ومرونة في حصة واحدة على طريقة HYROX.'],['private','coach.jpg','One coach, one plan, built around your body and your goal.','مدرب واحد وخطة واحدة مصممة حول جسمك وهدفك.'],['rehab','squat.jpg','Back, knee or shoulder pain? Train safely and come back stronger.','ألم في الظهر أو الركبة أو الكتف؟ تدرّب بأمان وارجع أقوى.'],['kickboxing','studio.jpg','Burn calories, learn real technique and let the stress out.','احرق السعرات وتعلّم تقنيات حقيقية وأخرج التوتر.'],['kids','race.jpg','Kids boxing: confidence, focus and fitness in a safe, fun class.','بوكسينج للأطفال: ثقة وتركيز ولياقة في حصة آمنة وممتعة.'],['camp','','Join a fitness camp or a race challenge with the team, like Alpha Race 2026.','انضم إلى معسكر لياقة أو تحدي سباق مع الفريق، مثل سباق Alpha 2026.']];
+pg.innerHTML=PD.map(p=>`<div class="pc rv ${p[1]?'':'t'}" data-p="${p[0]}">${p[1]?`<img src="media/${p[1]}" alt="" loading="lazy">`:''}<h3>${FH.L(FH.pg(p[0]))}</h3><p>${X(p[2],p[3])}</p><span>${X('Book a free trial →','احجز تجربة مجانية ←')}</span></div>`).join('');
+const st={pg:'functional',day:FH.day(1),time:''};
+function chips(el,items,isOn){el.innerHTML=items.map(i=>`<button type="button" data-v="${i.v}" class="${isOn(i.v)?'on':''}" ${i.dis?'disabled':''}>${i.h}</button>`).join('')}
+function draw(){
+ chips(cPg,FH.PROGRAMS.map(p=>({v:p.id,h:FH.L(p)})),v=>v===st.pg);
+ chips(cDay,[...Array(7)].map((_,i)=>{const d=FH.day(i);return{v:d,h:`${i===0?X('Today','اليوم'):i===1?X('Tomorrow','غدًا'):new Date(d+'T12:00').toLocaleDateString(AR?'ar-EG':'en-GB',{weekday:'short'})}<small>${new Date(d+'T12:00').toLocaleDateString(AR?'ar-EG':'en-GB',{day:'numeric',month:'short'})}</small>`}}),v=>v===st.day);
+ const n=new Date(),nowT=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`;
+ const sl=FH.SLOTS.map(t=>({v:t,h:FH.t12(t),dis:(st.day===FH.day(0)&&t<=nowT)||FH.taken(st.day,t)>=FH.CAP}));
+ if(st.time&&sl.find(s=>s.v===st.time&&s.dis))st.time='';
+ chips(cTime,sl,v=>v===st.time);
+ if(!sl.some(s=>!s.dis))cTime.innerHTML=`<span style="color:var(--muted);font-size:14px">${X('No sessions left today. Pick another day.','لا حصص متاحة اليوم. اختر يومًا آخر.')}</span>`;
+ sum.textContent=`${FH.L(FH.pg(st.pg))} · ${FH.niceDay(st.day)} · ${st.time?FH.t12(st.time):X('choose a time','اختر وقتًا')}`;
+}
+const pick=(el,fn)=>el.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;fn(b.dataset.v);draw()};
+pick(cPg,v=>st.pg=v);pick(cDay,v=>st.day=v);pick(cTime,v=>st.time=v);
+pg.onclick=e=>{const c=e.target.closest('[data-p]');if(!c)return;st.pg=c.dataset.p;draw();book.scrollIntoView()};
+bf.onsubmit=e=>{e.preventDefault();const err=t=>{msg.className='msg err';msg.textContent=t};
+ if(!st.time)return err(X('Please choose a time.','من فضلك اختر وقتًا.'));
+ if(!nm.value.trim()){nm.focus();return err(X('Please write your name.','من فضلك اكتب اسمك.'))}
+ if(ph.value.replace(/\D/g,'').length<10){ph.focus();return err(X('Please write a valid phone number.','من فضلك اكتب رقم هاتف صحيح.'))}
+ FH.addTrial({name:nm.value.trim(),phone:ph.value.trim(),program:st.pg,date:st.day,time:st.time,goal:gl.value.trim(),src:'Website',stage:'Booked'});
+ msg.className='msg ok';msg.innerHTML=`<b>${X('Your free trial is booked!','تم حجز تجربتك المجانية!')}</b> ${FH.esc(sum.textContent)}<br>${X('A coach will message you on WhatsApp to confirm.','سيتواصل معك مدرب على واتساب للتأكيد.')}<br><a href="${AR?'admin-ar.html':'admin.html'}" style="text-decoration:underline">${X('(Demo: see it in the studio dashboard)','(للعرض: شاهده في لوحة تحكم الاستوديو)')}</a>`;
+ st.time='';nm.value='';ph.value='';gl.value='';draw()};
+draw();
+waF.href=`https://wa.me/201010632331?text=${encodeURIComponent(X('Hi Fitness House, I would like to know more about your programs.','أهلًا Fitness House، أريد أعرف أكثر عن برامجكم.'))}`;
+document.querySelectorAll('.rl').forEach(r=>{const v=r.querySelector('video');r.onclick=()=>{document.querySelectorAll('.rl video').forEach(o=>{if(o!==v){o.muted=true}});if(v.paused){v.muted=false;v.play()}else{v.muted=!v.muted}}});
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.4});
+document.querySelectorAll('.rl video').forEach(v=>vio.observe(v));
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
